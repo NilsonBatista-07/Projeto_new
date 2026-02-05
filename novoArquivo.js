@@ -1,1 +1,5 @@
 console.log("novo Arqeuivo")
+console.log("status new ")
+console.log("status new ")
+console.log("status new ")
+console.log("status new ")
